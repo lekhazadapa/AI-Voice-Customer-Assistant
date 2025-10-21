@@ -26,11 +26,11 @@ def extract_fields_from_transcript(transcript):
         messages=[{"role": "user", "content": prompt}]
     )
 
-    return eval(response.choices[0].message["content"])  # Convert string to dict
+    return eval(response.choices[0].message["content"]) 
 
 
 def send_to_make(data):
-    webhook_url = "https://hook.eu2.make.com/y7jlkohyk81klt3odla6oxn4fxkxrw5b"  # Replace this
+    webhook_url = "https://hook.eu2.make.com/y7jlkohyk81klt3odla6oxn4fxkxrw5b"  
     response = requests.post(webhook_url, json=data)
     if response.status_code == 200:
         print("Sent to Make.com successfully")
